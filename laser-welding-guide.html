@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laser Welding: A Practical Guide | Weld Solutions</title>
+<meta name="description" content="Free laser welding guide for operators and technicians by Steven DeLalio, with a sample chapter and a laser welding glossary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="/"><img src="/images/ws-logo.png" alt="Weld Solutions"></a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">Menu</button>
+    <nav><a href="/systems/">Systems</a><a href="/services/">Services</a><a href="/software.html">Software</a><a href="/supplies/">Supplies</a><a href="/resources.html" class="on" aria-current="page">Resources</a><a href="/about.html">About</a><a class="nav-contact" href="/contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero"><div class="wrap" style="padding-bottom:56px">
+  <span class="label">Free laser welding guide</span>
+  <h1>Laser Welding: A Practical Guide</h1>
+  <p class="lead">By Steven DeLalio. A plain language guide written from more than 40 years of running laser welders in production, starting with a Raytheon SS-550 pulsed Nd:YAG laser at EB Industries in 1984. Over 110 pages and 25 chapters, with diagrams, worked examples, a one page operator quick reference, starting parameter tables, and a 60 question operator test with sign-off.</p>
+  <div class="btns"><a class="btn" href="mailto:info@weldsolutions.com?subject=Free%20copy%3A%20Laser%20Welding%20Guide&amp;body=Please%20send%20me%20a%20free%20copy%20of%20Laser%20Welding%3A%20A%20Practical%20Guide%20for%20Operators%20and%20Technicians.%0D%0A%0D%0AName%3A%0D%0ACompany%3A%0D%0A">Email for your free copy</a><a class="btn line" href="#glossary">Laser welding glossary</a></div>
+</div></section>
+<section><div class="wrap">
+  <span class="label">Contents</span>
+  <h2>What is inside</h2>
+  <ul style="columns:2;column-gap:56px">
+    <li>How a laser works</li>
+    <li>Nd:YAG, fiber, disk and CO2 lasers compared</li>
+    <li>Pulsed versus continuous wave</li>
+    <li>Peak power, average power, joules, frequency and pulse width</li>
+    <li>Optics: spot size, depth of focus and power density</li>
+    <li>Conduction versus keyhole welding</li>
+    <li>Weld size, penetration and overlap</li>
+    <li>Materials, from stainless to copper and gold</li>
+    <li>Joint design and fixturing</li>
+    <li>Shielding gas, laminar flow and the air knife</li>
+    <li>Developing a weld schedule</li>
+    <li>Defects and troubleshooting</li>
+    <li>Inspection and testing</li>
+    <li>Quality systems: AWS D17.1, ISO 9001, ISO 13485, AS9100, Nadcap, IQ OQ PQ</li>
+    <li>Daily checks and maintenance</li>
+    <li>Laser safety, with a lesson from the shop floor</li>
+    <li>Wobble, adjustable beam mode and depth monitoring</li>
+    <li>Jewelry welding</li>
+    <li>Filler wire and repair welding</li>
+    <li>Handheld fiber laser welding</li>
+    <li>Motion and automation</li>
+    <li>Laser cleaning and surface preparation</li>
+    <li>Laser versus electron beam welding</li>
+    <li>Buy a system or hire a job shop</li>
+    <li>Operator quick reference, parameter tables and operator test</li>
+  </ul>
+</div></section>
+<section class="tint"><div class="wrap">
+  <span class="label">A sample from the book</span>
+  <h2>Spot size, overlap and hermetic seals</h2>
+  <h3>The simple spot size calculation</h3>
+  <figure style="margin:16px 0 20px;max-width:820px"><img src="/images/optical-train.png" alt="Laser welding head optical train: feed fiber, collimator, parallel beam, focus lens, cover glass and spot on the part" style="width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff"><figcaption style="color:var(--muted);font-size:.9rem;margin-top:8px">The welding head images the end of the feed fiber onto the part. From Chapter 5 of the guide.</figcaption></figure>
+  <p>A very common setup: 50 &micro;m feed fiber, 100 mm collimator, 200 mm final focus lens.</p>
+  <ul>
+    <li>Divide the focus lens by the collimator: 200 &divide; 100 = 2</li>
+    <li>Multiply the fiber by that number: 50 &micro;m &times; 2 = <strong>100 &micro;m spot</strong></li>
+  </ul>
+  <p>A longer focus lens makes a bigger spot. A longer collimator makes a smaller spot. A bigger fiber makes a bigger spot.</p>
+
+  <h3>What hermetic sealing is, and why it needs more overlap</h3>
+  <p>A hermetic seal is a weld that is airtight. Gas and moisture cannot get in or out, not just today but for the life of the part. Hermetic seals protect electronics, sensors, batteries, medical implants and anything filled with a special gas, and they are proven with a helium leak test.</p>
+  <p class="note">Overlap is set at the surface, but the seal is made at the joint, where the weld is narrower.</p>
+  <p>Example: a 0.6 mm wide weld at 75% overlap steps 0.15 mm per pulse. If the weld is only 0.3 mm wide where the parts meet, the overlap there is 1 &minus; (0.15 &divide; 0.3) = 50%. Still sealed. At 50% surface overlap the step doubles, the overlap at the joint drops to zero, and you have a leaking part that looks perfect from the top. That is why hermetic seals run at 75 to 85% overlap.</p>
+
+  <h3>Travel speed from frequency</h3>
+  <table class="table">
+    <thead><tr><th>Frequency</th><th>Speed, 0.6 mm weld, 75% overlap</th></tr></thead>
+    <tbody>
+      <tr><td>5 Hz</td><td>0.75 mm/s (45 mm/min, 1.8 in/min)</td></tr>
+      <tr><td>10 Hz</td><td>1.5 mm/s (90 mm/min, 3.5 in/min)</td></tr>
+      <tr><td>20 Hz</td><td>3.0 mm/s (180 mm/min, 7.1 in/min)</td></tr>
+    </tbody>
+  </table>
+  <p>Skip the arithmetic with the Weld Solutions calculators on our <a href="/tools/">calculators page</a>.</p>
+</div></section>
+<section id="glossary"><div class="wrap">
+  <span class="label">Glossary</span>
+  <h2>Laser welding terms</h2>
+  <p>Common terms from the book, in plain language. For quality and inspection terms, see the <a href="/resources.html#glossary">quality glossary</a>.</p>
+  <dl class="gloss">
+<div><dt>ABM</dt><dd>Adjustable beam mode. A laser with a separately controlled core and ring beam.</dd></div>
+<div><dt>Air knife</dt><dd>A flat jet of clean, dry air across the beam that keeps spatter off the cover glass. Also called a cross jet.</dd></div>
+<div><dt>AMB</dt><dd>Adjustable mode beam, IPG&#x27;s name for its core and ring beam lasers. See ABM.</dd></div>
+<div><dt>Aspect ratio</dt><dd>Weld depth divided by width.</dd></div>
+<div><dt>AWS D17.1</dt><dd>American Welding Society specification for fusion welding of aerospace hardware.</dd></div>
+<div><dt>BPP</dt><dd>Beam parameter product. Beam radius times divergence angle. Lower means better focusing.</dd></div>
+<div><dt>C of C</dt><dd>Certificate of conformance. The supplier&#x27;s signed statement that parts meet requirements.</dd></div>
+<div><dt>CO2 laser</dt><dd>Gas laser at 10,600 nm, delivered by mirrors. Strong on nonmetals, weak on reflective metals.</dd></div>
+<div><dt>Collimator</dt><dd>The lens that turns the spreading beam from the fiber into a parallel beam.</dd></div>
+<div><dt>Conduction mode</dt><dd>Wide, shallow welding where heat flows in from the surface.</dd></div>
+<div><dt>Cover glass</dt><dd>Inexpensive protective window that shields the focus lens. Also called protective window.</dd></div>
+<div><dt>Cpk</dt><dd>A statistic that shows how well a process stays inside its limits.</dd></div>
+<div><dt>Crown width</dt><dd>Width of the weld at the top surface.</dd></div>
+<div><dt>CW</dt><dd>Continuous wave. The laser stays on rather than pulsing.</dd></div>
+<div><dt>Depth of focus</dt><dd>How far the part can move up or down before the weld changes.</dd></div>
+<div><dt>DI water</dt><dd>Deionized water used to cool lasers.</dd></div>
+<div><dt>Disk laser</dt><dd>Diode pumped laser using a thin Yb:YAG disk, about 1030 nm, fiber delivered.</dd></div>
+<div><dt>Duty cycle</dt><dd>Fraction of time the laser is on.</dd></div>
+<div><dt>Fiber laser</dt><dd>A laser whose light is made in a doped glass fiber pumped by diodes.</dd></div>
+<div><dt>Flash lamp</dt><dd>Krypton or xenon lamp that pumps a YAG laser. A consumable.</dd></div>
+<div><dt>Focus lens</dt><dd>The lens that focuses the beam to a spot on the part.</dd></div>
+<div><dt>Frequency</dt><dd>Pulses per second, in hertz (Hz). Also rep rate.</dd></div>
+<div><dt>Heat affected zone (HAZ)</dt><dd>Base metal next to the weld changed by heat but not melted.</dd></div>
+<div><dt>Hermetic seal</dt><dd>An airtight weld that keeps gas and moisture in or out, verified by helium leak testing.</dd></div>
+<div><dt>Interface width</dt><dd>Width of the weld where the two parts meet. The seal is made here.</dd></div>
+<div><dt>IQ, OQ, PQ</dt><dd>Installation, operational and performance qualification. Steps of process validation.</dd></div>
+<div><dt>ISO 13485</dt><dd>Quality management system standard for medical devices.</dd></div>
+<div><dt>ISO 9001</dt><dd>International standard for quality management systems.</dd></div>
+<div><dt>Joule (J)</dt><dd>Unit of energy. One watt for one second.</dd></div>
+<div><dt>Keyhole</dt><dd>Vapor filled cavity that lets the beam penetrate deep into the metal.</dd></div>
+<div><dt>Laminar flow</dt><dd>Smooth, non swirling gas flow that blankets the weld without pulling in air.</dd></div>
+<div><dt>LDD</dt><dd>Laser Depth Dynamics inline coherent imaging, which measures keyhole depth during welding.</dd></div>
+<div><dt>LSO</dt><dd>Laser safety officer.</dd></div>
+<div><dt>Nadcap</dt><dd>Aerospace industry accreditation program for special processes such as welding.</dd></div>
+<div><dt>Nd:YAG</dt><dd>Neodymium doped yttrium aluminum garnet. Crystal laser at 1064 nm.</dd></div>
+<div><dt>Optical density (OD)</dt><dd>How much laser eyewear reduces the light. OD 7 means ten million times.</dd></div>
+<div><dt>Overlap</dt><dd>How much each pulse spot overlaps the previous one, in percent.</dd></div>
+<div><dt>Peak power</dt><dd>Power during the pulse.</dd></div>
+<div><dt>Penetration</dt><dd>How deep the weld melts into the part.</dd></div>
+<div><dt>Porosity</dt><dd>Gas holes inside a weld.</dd></div>
+<div><dt>Power density</dt><dd>Power divided by spot area.</dd></div>
+<div><dt>Pulse shaping</dt><dd>Changing power during a single pulse.</dd></div>
+<div><dt>Pulse width</dt><dd>How long each pulse lasts.</dd></div>
+<div><dt>QCW</dt><dd>Quasi continuous wave fiber laser. Pulses at about ten times average power.</dd></div>
+<div><dt>QMS</dt><dd>Quality management system.</dd></div>
+<div><dt>Rep rate</dt><dd>Repetition rate. Same as frequency.</dd></div>
+<div><dt>Special process</dt><dd>A process whose results cannot be fully checked by inspecting the finished part, such as welding.</dd></div>
+<div><dt>Spot size</dt><dd>Diameter of the focused beam on the part.</dd></div>
+<div><dt>Traveler</dt><dd>The document that travels with a job and records every step.</dd></div>
+<div><dt>Wobble</dt><dd>Oscillating the beam in a small pattern while welding.</dd></div>
+<div><dt>WPS, PQR</dt><dd>Welding procedure specification and procedure qualification record.</dd></div>
+  </dl>
+</div></section>
+<section class="tint"><div class="wrap cols wide-left">
+  <div>
+    <span class="label">About the author</span>
+    <h2>Steven DeLalio</h2>
+    <p>Steven started at EB Industries in Farmingdale, New York, in 1976, in electron beam welding. In 1984 he specified, accepted and ran the company&rsquo;s first laser, and he grew its laser business on hermetic sealing of electronic housings. He became president in 1993 and sold the company in 2019. Today he runs Weld Solutions.</p>
+  </div>
+  <div class="box">
+    <h3>Get the full guide, free</h3>
+    <p>Email us and we will send you the complete PDF.</p>
+    <a class="btn" href="mailto:info@weldsolutions.com?subject=Free%20copy%3A%20Laser%20Welding%20Guide&amp;body=Please%20send%20me%20a%20free%20copy%20of%20Laser%20Welding%3A%20A%20Practical%20Guide%20for%20Operators%20and%20Technicians.%0D%0A%0D%0AName%3A%0D%0ACompany%3A%0D%0A">Email info@weldsolutions.com</a>
+  </div>
+</div></section>
+<section class="closing"><div class="wrap">
+  <div><h2>Have a weld that will not behave?</h2><p>Ask us. We have probably seen it before.</p></div>
+  <div class="btns"><a class="btn" href="/contact.html">Get in touch</a><a class="btn line" href="tel:+19124219447">912-421-9447</a></div>
+</div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <img src="/images/ws-logo.png" alt="Weld Solutions">
+      <p>Laser and electron beam welding. Systems, services, software and supplies. Serving customers nationwide.</p>
+    </div>
+    <div>
+      <h4>Weld Solutions</h4>
+      <a href="/systems/">Systems</a>
+      <a href="/services/">Services</a>
+      <a href="/services/consulting.html">Consulting</a>
+      <a href="/software.html">Software</a>
+      <a href="/supplies/">Supplies</a>
+      <a href="/resources.html">Resources</a>
+      <a href="/about.html">About</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="tel:+19124219447">912-421-9447</a>
+      <a href="mailto:info@weldsolutions.com">info@weldsolutions.com</a>
+      <a href="mailto:sales@weldsolutions.com">sales@weldsolutions.com</a>
+    </div>
+  </div>
+  <div class="wrap legal">&copy; <span class="yr">2026</span> Weld Solutions, a registered fictitious name of DeLalio Ventures LLC</div>
+</footer>
+<script>document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());</script>
+</body>
+</html>

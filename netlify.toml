@@ -1,2 +1,113 @@
 [build]
   publish = "."
+
+# ---- Other domains and subdomains (active once each is added to this Netlify site) ----
+[[redirects]]
+  from = "https://lbweld.com/laser-welding-guide.html"
+  to = "https://weldsolutions.com/laser-welding-guide.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://lbweld.com/quality-glossary.html"
+  to = "https://weldsolutions.com/resources.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://lbweld.com/quality.html"
+  to = "https://weldsolutions.com/services/quality.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://lbweld.com/parts.html"
+  to = "https://weldsolutions.com/services/parts.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://lbweld.com/*"
+  to = "https://weldsolutions.com/services/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.lbweld.com/*"
+  to = "https://weldsolutions.com/services/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://services.weldsolutions.com/*"
+  to = "https://weldsolutions.com/services/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://systems.weldsolutions.com/*"
+  to = "https://weldsolutions.com/systems/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://tools.weldsolutions.com/*"
+  to = "https://weldsolutions.com/tools/"
+  status = 301
+  force = true
+
+# ---- Pages moved within this site ----
+[[redirects]]
+  from = "/consulting.html"
+  to = "/services/consulting.html"
+  status = 301
+
+# ---- Old GoDaddy Website Builder pages ----
+[[redirects]]
+  from = "/what-we-do-summary"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/engineering"
+  to = "/services/consulting.html"
+  status = 301
+[[redirects]]
+  from = "/consultation"
+  to = "/services/consulting.html"
+  status = 301
+[[redirects]]
+  from = "/weld-services"
+  to = "/services/"
+  status = 301
+[[redirects]]
+  from = "/laser-welding"
+  to = "/services/"
+  status = 301
+[[redirects]]
+  from = "/electron-beam-welding"
+  to = "/services/electron-beam.html"
+  status = 301
+[[redirects]]
+  from = "/cutting-edge-technology"
+  to = "/services/"
+  status = 301
+[[redirects]]
+  from = "/our-history"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/steve-delalio-in-the-news-1"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact.html"
+  status = 301
+[[redirects]]
+  from = "/stuff-we-sell"
+  to = "/supplies/"
+  status = 301
+[[redirects]]
+  from = "/laser-welding-solver"
+  to = "/tools/"
+  status = 301
+[[redirects]]
+  from = "/m&a-/deltaxadvisors"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/m%26a-%2F-deltaxadvisors"
+  to = "/about.html"
+  status = 301
