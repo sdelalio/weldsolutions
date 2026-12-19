@@ -218,7 +218,7 @@ footer.site { padding: 48px 0 28px; font-size: .95rem; }
 
 /* home: EB hero and expertise band */
 .vhero { min-height: min(88vh, 820px); }
-.vhero-video { object-position: 64% 50%; }
+.vhero-video { object-position: 62% 50%; }
 .vhero-shade { background: linear-gradient(90deg, rgba(8,9,12,.9) 0%, rgba(8,9,12,.68) 38%, rgba(8,9,12,.08) 72%), linear-gradient(0deg, rgba(8,9,12,.55) 0%, rgba(8,9,12,0) 40%); }
 .vlabel { color: #9fb4ee; letter-spacing: .12em; text-transform: uppercase; }
 .vhero h1 { max-width: 11em; font-size: clamp(2.4rem, 5.4vw, 4.6rem); line-height: 1.02; margin-bottom: 10px; }
@@ -238,7 +238,7 @@ footer.site { padding: 48px 0 28px; font-size: .95rem; }
 .xp-t p { color: #b9b5ad; margin: 0; font-size: 1rem; }
 @media (max-width: 980px) { .xp-grid { grid-template-columns: 1fr 1fr; } .vhero-shade { background: rgba(8,9,12,.66); } }
 @media (max-width: 620px) { .xp-grid { grid-template-columns: 1fr; } }
-@media (prefers-reduced-motion: reduce) { .vhero { background: #0e1014 url(/images/hero-weld-real.jpg) 64% 50%/cover; } }
+@media (prefers-reduced-motion: reduce) { .vhero { background: #0e1014 url(/images/hero-ebw-real.jpg) 62% 50%/cover; } }
 
 /* larger logo and headings */
 .foot img { max-height: 70px; width: auto; }
