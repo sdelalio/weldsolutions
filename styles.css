@@ -215,3 +215,27 @@ footer.site { padding: 48px 0 28px; font-size: .95rem; }
 .docs li::before { content: counter(d); grid-row: span 2; font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--blue); }
 .docs b { font-family: "Archivo", Arial, sans-serif; }
 .docs span { color: var(--ink-2); font-size: .95rem; }
+
+/* home: EB hero and expertise band */
+.vhero { min-height: min(88vh, 820px); }
+.vhero-video { object-position: 68% 50%; }
+.vhero-shade { background: linear-gradient(90deg, rgba(8,9,12,.9) 0%, rgba(8,9,12,.68) 38%, rgba(8,9,12,.08) 72%), linear-gradient(0deg, rgba(8,9,12,.55) 0%, rgba(8,9,12,0) 40%); }
+.vlabel { color: #9fb4ee; letter-spacing: .12em; text-transform: uppercase; }
+.vhero h1 { max-width: 11em; font-size: clamp(2.4rem, 5.4vw, 4.6rem); line-height: 1.02; margin-bottom: 10px; }
+.vsub { font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: clamp(1.3rem, 2.4vw, 2rem); color: #ff9b4a; margin: 0 0 18px; }
+.vhero .lead { max-width: 34em; }
+.xp { background: #0e1014; color: #e9e6df; border-bottom: 2px solid var(--rule); }
+.xp .label { color: #9fb4ee; }
+.xp h2 { color: #fff; max-width: 18em; }
+.xp-head p { color: #b9b5ad; max-width: 40em; }
+.xp-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 36px; border-top: 1px solid #2b2f37; border-left: 1px solid #2b2f37; }
+.xp-t { position: relative; padding: 28px 26px 30px; border-right: 1px solid #2b2f37; border-bottom: 1px solid #2b2f37; transition: background .25s; overflow: hidden; }
+.xp-t::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: linear-gradient(90deg, #ff9b4a, #c8202a); transition: width .35s ease; }
+.xp-t:hover { background: #151922; }
+.xp-t:hover::after { width: 100%; }
+.xp-t .idx { font-family: "IBM Plex Mono", monospace; color: #ff9b4a; font-size: .85rem; }
+.xp-t h3 { color: #fff; font-size: 1.35rem; margin: 10px 0 8px; }
+.xp-t p { color: #b9b5ad; margin: 0; font-size: 1rem; }
+@media (max-width: 980px) { .xp-grid { grid-template-columns: 1fr 1fr; } .vhero-shade { background: rgba(8,9,12,.66); } }
+@media (max-width: 620px) { .xp-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .vhero { background: #0e1014 url(/images/hero-ebw.jpg) 68% 50%/cover; } }
