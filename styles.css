@@ -326,7 +326,7 @@ footer.site { background: #07080a; border-top: 1px solid var(--rule); color: var
 
 /* split hero: real beam footage on the right, fading into black */
 .vhero { background: #07080a; }
-.vhero-video { left: auto; right: 0; width: 56%; height: 100%; object-fit: cover; object-position: 50% 30%;
+.vhero-video { left: auto; right: 0; width: 56%; height: 100%; object-fit: cover; object-position: 50% 62%;
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%); mask-image: linear-gradient(90deg, transparent 0%, #000 34%); }
 .vhero-shade { background: linear-gradient(0deg, rgba(7,8,10,.55) 0%, rgba(7,8,10,0) 30%); }
 .vhero-text { position: relative; z-index: 2; }
@@ -335,4 +335,44 @@ footer.site { background: #07080a; border-top: 1px solid var(--rule); color: var
   .vhero-video { width: 100%; -webkit-mask-image: none; mask-image: none; object-position: 50% 30%; }
   .vhero-shade { background: rgba(7,8,10,.62); }
 }
-@media (prefers-reduced-motion: reduce) { .vhero { background: #07080a url(/images/hero-eb-beam.jpg) right 30%/56% auto no-repeat; } }
+@media (prefers-reduced-motion: reduce) { .vhero { background: #07080a url(/images/hero-eb-keyhole.jpg) right 30%/56% auto no-repeat; } }
+
+
+/* =========================================================
+   Light steel theme (Dec 21): bright pages, dark hero / team band / footer
+   ========================================================= */
+:root {
+  --paper: #f4f5f7; --paper-2: #e9ecf0; --panel: #ffffff;
+  --ink: #15181d; --ink-2: #555d69; --rule: #d2d7de; --hair: #d2d7de;
+  --blue: #2f5fd6; --orange: #f26a0c;
+}
+body { background: var(--paper); color: var(--ink); }
+a { color: var(--ink); }
+a:hover { color: #c4480a; }
+.label { color: #d4570a; }
+section { border-bottom: 1px solid var(--rule); }
+.btn { background: var(--orange); border-color: var(--orange); color: #fff !important; }
+.btn:hover { background: #d95a05; border-color: #d95a05; color: #fff !important; }
+.btn.line { background: transparent; color: var(--ink) !important; border-color: #9aa2ad; }
+.btn.line:hover { background: var(--ink); border-color: var(--ink); color: #fff !important; }
+.box, .plate { background: var(--panel); border-color: var(--rule); box-shadow: 0 1px 2px rgba(20,24,30,.05); }
+.plate-img { background: #f7f8fa; }
+.form input, .form textarea, .form select { background: #fff; color: var(--ink); border-color: #b9c0ca; }
+/* dark islands keep light text */
+.vhero, .xp, .closing, footer.site { color: #eef0f3; }
+.vhero .lead { color: #d9dde3; }
+.btn.light { background: var(--orange); border-color: var(--orange); color: #fff !important; }
+.btn.line.light { background: rgba(0,0,0,.3); border-color: rgba(255,255,255,.75); color: #fff !important; }
+.btn.line.light:hover { background: #fff; color: #15181d !important; }
+.xp-head p, .xp-t p { color: #b4bac3; }
+.closing { background: linear-gradient(90deg, #1a120c, #0d0f12 60%); }
+.closing h2, .closing p { color: #eef0f3; }
+.closing .btn.line { color: #eef0f3 !important; border-color: #6b737e; }
+footer.site { background: #0d0f12; }
+footer.site a, footer.site p, .legal { color: #a6adb7; }
+.foot h4 { color: #fff; }
+/* stats band: white, bold numbers, tight copy */
+.facts { background: #fff; }
+.fact-row b { color: var(--ink); font-size: 2.1rem; }
+.fact-row span { color: var(--ink-2); line-height: 1.35; display: block; margin-top: 2px; }
+.fact-row div { border-left-color: var(--rule); }
