@@ -335,7 +335,7 @@ footer.site { background: #07080a; border-top: 1px solid var(--rule); color: var
   .vhero-video { width: 100%; -webkit-mask-image: none; mask-image: none; object-position: 50% 30%; }
   .vhero-shade { background: rgba(7,8,10,.62); }
 }
-@media (prefers-reduced-motion: reduce) { .vhero { background: #07080a url(/images/hero-eb-keyhole.jpg) right 30%/56% auto no-repeat; } }
+@media (prefers-reduced-motion: reduce) { .vhero { background: #07080a url(/images/hero-ebw-light.jpg) right 30%/56% auto no-repeat; } }
 
 
 /* =========================================================
@@ -376,3 +376,8 @@ footer.site a, footer.site p, .legal { color: #a6adb7; }
 .fact-row b { color: var(--ink); font-size: 2.1rem; }
 .fact-row span { color: var(--ink-2); line-height: 1.35; display: block; margin-top: 2px; }
 .fact-row div { border-left-color: var(--rule); }
+
+/* full-width hero for the rendered EB loop */
+.vhero-video { left: 0; right: 0; width: 100%; -webkit-mask-image: none; mask-image: none; object-position: 64% 50%; }
+.vhero-shade { background: linear-gradient(90deg, rgba(10,12,15,.78) 0%, rgba(10,12,15,.5) 38%, rgba(10,12,15,0) 64%), linear-gradient(0deg, rgba(10,12,15,.35) 0%, rgba(10,12,15,0) 30%); }
+@media (max-width: 980px) { .vhero-shade { background: rgba(10,12,15,.58); } }
