@@ -323,3 +323,16 @@ footer.site { background: #07080a; border-top: 1px solid var(--rule); color: var
 .tb div { border-color: var(--rule) !important; }
 .tb dt { color: var(--ink-2); }
 .vhero-shade { background: linear-gradient(90deg, rgba(8,9,12,.82) 0%, rgba(8,9,12,.5) 36%, rgba(8,9,12,0) 66%), linear-gradient(0deg, rgba(8,9,12,.45) 0%, rgba(8,9,12,0) 35%); }
+
+/* split hero: real beam footage on the right, fading into black */
+.vhero { background: #07080a; }
+.vhero-video { left: auto; right: 0; width: 56%; height: 100%; object-fit: cover; object-position: 50% 30%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%); mask-image: linear-gradient(90deg, transparent 0%, #000 34%); }
+.vhero-shade { background: linear-gradient(0deg, rgba(7,8,10,.55) 0%, rgba(7,8,10,0) 30%); }
+.vhero-text { position: relative; z-index: 2; }
+.vhero h1, .vhero .lead { text-shadow: 0 2px 18px rgba(0,0,0,.6); }
+@media (max-width: 980px) {
+  .vhero-video { width: 100%; -webkit-mask-image: none; mask-image: none; object-position: 50% 30%; }
+  .vhero-shade { background: rgba(7,8,10,.62); }
+}
+@media (prefers-reduced-motion: reduce) { .vhero { background: #07080a url(/images/hero-eb-beam.jpg) right 30%/56% auto no-repeat; } }
