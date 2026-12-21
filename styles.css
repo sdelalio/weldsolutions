@@ -252,3 +252,74 @@ h2 { font-size: clamp(1.9rem, 3.4vw, 2.7rem); }
 .logo img { height: 70px; }
 header nav a { font-size: 15px; }
 @media (max-width: 620px) { .bar { height: 68px; } .logo img { height: 50px; } }
+
+
+/* =========================================================
+   Industrial dark theme (Dec 2026): black and steel, weld orange, WS blue
+   ========================================================= */
+:root {
+  --paper: #0b0d10; --paper-2: #13171c; --panel: #181d24;
+  --ink: #eef0f3; --ink-2: #a2a9b3;
+  --rule: #2a3039; --hair: #2a3039;
+  --blue: #4f86ff; --orange: #ff7a1a; --red: #e0352b;
+}
+body { background: var(--paper); color: var(--ink); font-family: "Barlow", "Helvetica Neue", Arial, sans-serif; font-size: 18px; line-height: 1.6; }
+h1, h2, h3, h4, .tb dd, .table th, .gloss dt, .steps b, .policy p, .fact-row b, .docs b, .docs li::before, .row .go, .plain li b, .vsub { font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif; }
+h1, h2 { font-weight: 700; letter-spacing: -0.005em; text-transform: none; }
+h3 { font-weight: 700; letter-spacing: .01em; }
+.label, figcaption, .tb dt, .nav-num, .idx, .jump, .legal, .table td .sub, .plate .mat {
+  font-family: "Barlow Condensed", Arial, sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; }
+.label { color: var(--orange); font-size: .9rem; }
+a { color: var(--ink); }
+a:hover { color: var(--orange); }
+/* header stays light so the logo reads */
+header.site { background: #f4f5f6; border-bottom: 3px solid var(--orange); }
+header.site nav a { color: #14181e; font-family: "Barlow Condensed", Arial, sans-serif; font-weight: 600; font-size: 17px; text-transform: uppercase; letter-spacing: .06em; }
+header.site nav a:hover, header.site nav a.on { color: #c4480a; }
+.logo img { mix-blend-mode: normal; }
+.nav-contact { border-color: #14181e !important; }
+.nav-contact:hover { background: #14181e !important; color: #fff !important; }
+.menu-btn { border-color: #14181e; color: #14181e; }
+@media (max-width: 900px) { header nav { background: #f4f5f6 !important; } }
+/* sections and panels */
+section { border-bottom: 1px solid var(--rule); }
+section.tint, .subnav { background: var(--paper-2); }
+.box, .plate { background: var(--panel); border-color: var(--rule); }
+.plate-img { background: #0f1216; border-color: var(--rule); }
+.row:hover { background: var(--paper-2); }
+.table th, .table td { border-color: var(--rule) !important; }
+/* buttons */
+.btn { background: var(--orange); border-color: var(--orange); color: #101215 !important; font-family: "Barlow Condensed", Arial, sans-serif; font-weight: 700; font-size: 1.05rem; text-transform: uppercase; letter-spacing: .06em; border-radius: 2px; }
+.btn:hover { background: #ff9447; border-color: #ff9447; color: #101215 !important; }
+.btn.line { background: transparent; color: var(--ink) !important; border-color: #5a626e; }
+.btn.line:hover { background: var(--ink); border-color: var(--ink); color: #101215 !important; }
+.btn.light { background: var(--orange); border-color: var(--orange); color: #101215 !important; }
+.btn.line.light { background: rgba(0,0,0,.25); border-color: rgba(255,255,255,.7); color: #fff !important; }
+.closing { background: linear-gradient(90deg, #15100c, #0b0d10 60%); border-top: 1px solid var(--rule); color: var(--ink); }
+.closing .btn { background: var(--orange); border-color: var(--orange); color: #101215 !important; }
+.closing .btn.line { background: transparent; border-color: #5a626e; color: var(--ink) !important; }
+/* forms */
+.form input, .form textarea, .form select { background: #0f1216; color: var(--ink); border-color: #3a414c; font-family: "Barlow", Arial, sans-serif; }
+/* stats band: big numbers, orange rule */
+.facts { background: #0f1216; }
+.fact-row div { border-left-color: var(--rule); padding-top: 30px; padding-bottom: 30px; position: relative; }
+.fact-row div::before { content: ""; position: absolute; top: 0; left: 22px; width: 36px; height: 3px; background: var(--orange); }
+.fact-row div:first-child::before { left: 0; }
+.fact-row b { font-size: 2.2rem; font-weight: 700; color: #fff; line-height: 1.1; }
+.fact-row span { color: var(--ink-2); font-size: 1rem; }
+/* footer */
+footer.site { background: #07080a; border-top: 1px solid var(--rule); color: var(--ink-2); }
+.foot img { mix-blend-mode: normal; background: #f4f5f6; padding: 8px 10px; border-radius: 3px; }
+.foot h4 { color: #fff; }
+.foot a { color: var(--ink-2); }
+.foot a:hover { color: var(--orange); }
+/* team band and hero accents */
+.xp { background: #08090b; }
+.xp .label, .vlabel { color: var(--orange); }
+.xp-t .idx { color: var(--orange); }
+.vsub { color: var(--orange); }
+.docs li::before { color: var(--orange); }
+.tb { border-color: var(--rule) !important; }
+.tb div { border-color: var(--rule) !important; }
+.tb dt { color: var(--ink-2); }
+.vhero-shade { background: linear-gradient(90deg, rgba(8,9,12,.82) 0%, rgba(8,9,12,.5) 36%, rgba(8,9,12,0) 66%), linear-gradient(0deg, rgba(8,9,12,.45) 0%, rgba(8,9,12,0) 35%); }
